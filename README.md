@@ -10,7 +10,7 @@
 <h3>🥼 Lab Reports</h3>
 
 - <b>LaTeX Lab Reports</b>
-  - [Determination of K<sub>c</sub>](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [Determination of K<sub>c</sub>](https://github.com/Council05/DeterminationOfKc_CHE4BW26)
 
 <h3>🖱️ Programming Projects</h3>
 
